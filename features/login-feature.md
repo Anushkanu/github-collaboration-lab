@@ -10,3 +10,5 @@ This feature allows users to log in.
 - User should enter password.
 - System should validate credentials.
 - Invalid credentials should show an error.
+- Account should be locked after 5 failed login attempts.
+- Password must contain at least 8 characters.
