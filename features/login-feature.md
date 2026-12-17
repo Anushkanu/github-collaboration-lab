@@ -17,3 +17,8 @@ This feature allows users to log in.
 
 - The system should record failed login attempts.
 - Login activity should be available for security monitoring.
+
+## Password Validation
+
+- The system should reject passwords containing only spaces.
+- The system should display a clear message when password validation fails.
