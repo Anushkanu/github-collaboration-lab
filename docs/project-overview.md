@@ -1,0 +1,1 @@
+- The project follows a branch-based Git collaboration workflow.
