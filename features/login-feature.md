@@ -22,3 +22,6 @@ This feature allows users to log in.
 
 - The system should reject passwords containing only spaces.
 - The system should display a clear message when password validation fails.
+- Login page should display a welcome message.
+- Login page should show an error message for invalid credentials.
+- Login page should provide a password reset option.
