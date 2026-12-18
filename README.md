@@ -22,3 +22,4 @@ workflows used in software development teams.
 - Code reviews
 - Release management
 - CI/CD workflows
+- Project documentation is maintained collaboratively by the team.
