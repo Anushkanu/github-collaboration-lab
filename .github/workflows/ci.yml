@@ -1,0 +1,29 @@
+name: GitHub Collaboration Lab CI
+
+# When should GitHub run this workflow?
+on:
+  push:
+    branches:
+      - main
+
+# What tasks should GitHub perform?
+jobs:
+  project-check:
+    name: Check Project Files
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Display welcome message
+        run: echo "GitHub Actions is working!"
+
+      - name: Check README file
+        run: test -f README.md
+
+      - name: Check login feature file
+        run: test -f features/login-feature.md
+
+      - name: Show success message
+        run: echo "All project files are present!"
