@@ -27,8 +27,7 @@ jobs:
         run: test -f README.md
 
       - name: Validate README content
-        run: grep -q "GitHub Collaboration Lab" README.md
-
+        run: grep -q "This text does not exist" README.md
       - name: Check login feature file
         run: test -f features/login-feature.md
 
