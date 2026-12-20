@@ -6,6 +6,10 @@ on:
     branches:
       - main
 
+  pull_request:
+    branches:
+      - main
+
 # What tasks should GitHub perform?
 jobs:
   project-check:
