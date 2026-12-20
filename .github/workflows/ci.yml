@@ -35,5 +35,17 @@ jobs:
       - name: Validate login security requirement
         run: grep -q "Account should be locked after 5 failed login attempts" features/login-feature.md
 
+      - name: Check test cases file
+        run: test -f testing/test-cases.md
+
+      - name: Validate valid login test case
+        run: grep -q "Valid Login" testing/test-cases.md
+
+      - name: Validate invalid password test case
+        run: grep -q "Invalid Password" testing/test-cases.md
+
+      - name: Validate account lock test case
+        run: grep -q "Account Lock" testing/test-cases.md
+
       - name: Show success message
         run: echo "All project files are present!"
