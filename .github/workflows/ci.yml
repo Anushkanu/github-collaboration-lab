@@ -20,7 +20,7 @@ jobs:
         run: echo "GitHub Actions is working!"
 
       - name: Check README file
-        run: test -f README.md
+        run: test -f README-TEST.md
 
       - name: Check login feature file
         run: test -f features/login-feature.md
