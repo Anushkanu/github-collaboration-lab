@@ -10,6 +10,8 @@ on:
     branches:
       - main
 
+  workflow_dispatch:
+
 # What tasks should GitHub perform?
 jobs:
   project-check:
